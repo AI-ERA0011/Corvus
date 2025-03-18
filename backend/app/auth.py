@@ -63,3 +63,4 @@ async def owner_only(ctx: Auth.types.AuthContext, value: dict) -> dict:
     metadata = value.setdefault("metadata", {})
     metadata["owner"] = ctx.user.identity
     return {"owner": ctx.user.identity}
+// update 2025-03-18 8:40:41
