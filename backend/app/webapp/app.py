@@ -93,3 +93,4 @@ async def get_batch_status(req: BatchStatusRequest):
     """Check the status of multiple ingestion tasks at once."""
     statuses = [await asyncio.to_thread(_check_task, tid) for tid in req.task_ids]
     return {"statuses": statuses}
+// update 2025-05-01 16:20:18
