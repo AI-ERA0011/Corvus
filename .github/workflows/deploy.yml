@@ -21,3 +21,4 @@ jobs:
         run: flyctl deploy --config fly.worker.toml --remote-only
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+// update 2025-05-08 8:12:50
