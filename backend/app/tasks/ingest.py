@@ -122,3 +122,4 @@ def ingest_paper_task(self, paper_dict: dict) -> dict:
             "error": f"PDF processing failed — {e}",
         }
 // update 2025-04-18 17:39:26
+// update 2025-05-09 17:44:44
