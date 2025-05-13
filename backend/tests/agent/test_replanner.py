@@ -466,3 +466,4 @@ def test_replan_subtle_explain_selected():
     # User now wants QA even though original plan was find_only
     t.log_feedback(key="correct_plan", score=int("retrieve_and_answer_question" in result["plan_steps"]))
     assert "retrieve_and_answer_question" in result["plan_steps"]
+// update 2025-05-13 14:47:44
