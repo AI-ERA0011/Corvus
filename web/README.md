@@ -49,3 +49,4 @@ Make sure the backend is running (`uv run langgraph dev` in `backend/`), then op
 - **Thread history sidebar** — persistent conversation threads with a loading skeleton while history fetches
 - **Rich markdown rendering** — syntax-highlighted code blocks, tables, and inline formatting
 - **Paper citations** — paper cards with metadata displayed inline in the conversation
+// update 2025-05-16 17:45:58
