@@ -378,3 +378,4 @@ def test_clarification_then_find_then_qa_subtle():
     expected = ["find_papers", "retrieve_and_answer_question"]
     t.log_feedback(key="correct_plan", score=int(result == expected))
     assert result == expected, f"Expected {expected}, got {result}"
+// update 2025-05-20 15:42:18
