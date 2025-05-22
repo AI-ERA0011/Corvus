@@ -274,3 +274,4 @@ def test_qa_output_is_complete_question():
     t.log_feedback(key="is_question", score=int(result.strip().endswith("?")))
 
     assert word_count >= 5, f"QA query is too short: {result!r}"
+// update 2025-05-22 12:41:45
