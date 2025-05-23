@@ -22,3 +22,4 @@ celery_app.conf.update(
 
 # Explicitly register task modules
 celery_app.conf.include = ["app.tasks.ingest"]
+// update 2025-05-23 14:4:21
