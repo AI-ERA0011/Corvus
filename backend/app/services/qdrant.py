@@ -370,4 +370,4 @@ class QdrantService:
             exact=False,
         )
         logger.info(f"check_paper_exists({paper_id!r}): count={result.count}")
-        return result.count > 0
+        return result.count > 0// update 2025-06-30 14:36:31
